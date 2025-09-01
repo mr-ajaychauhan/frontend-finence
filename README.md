@@ -137,9 +137,4 @@ The frontend will be available at http://localhost:3000 and the backend at http:
 │   │   ├── routes/        # API routes
 │   │   ├── scripts/       # Utility scripts
 │   │   └── types/         # TypeScript types
-│   └── prisma/           # Database schema and migrations
-```
-
-## License
-
-MIT License
+│   └── prisma/           # Database schema and
